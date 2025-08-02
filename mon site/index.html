@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chaussures Élite</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f7f7f7;
+      color: #333;
+    }
+    header {
+      background-color: #111;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: url('https://images.unsplash.com/photo-1589927986089-35812388d1e2') no-repeat center;
+      background-size: cover;
+      color: white;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    .card h3 {
+      margin-top: 15px;
+    }
+    footer {
+      background-color: #111;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Chaussures Élite</h1>
+    <p>Confort. Style. Performance.</p>
+  </header>
+
+  <section class="hero">
+    <h2>Nouvelle collection 2025</h2>
+    <p>Découvrez nos modèles les plus innovants.</p>
+  </section>
+
+  <section class="products">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600180758890-6c73c6f9f0f9" alt="Chaussure sport">
+      <h3>Air Runner 500</h3>
+      <p>Chaussures de sport ultra légères</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1618211412216-03d8fa360bb2" alt="Chaussure ville">
+      <h3>Urban Classic</h3>
+      <p>Élégance et confort pour la ville</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772" alt="Chaussure randonnée">
+      <h3>Trail Max</h3>
+      <p>Parfaites pour l’aventure et les randonnées</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Chaussures Élite — Tous droits réservés
+  </footer>
+
+</body>
+</html>
